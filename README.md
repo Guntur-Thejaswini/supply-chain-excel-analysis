@@ -4,7 +4,7 @@
 
 **Skills:** Power Query · Power Pivot · DAX · PivotTables · What-If Analysis · Dashboard design
 
-!![alt text](<DASHBOARD IMAGE-1.png>)
+!![Dashboard Image](<DASHBOARD IMAGE-1.png>)
 
 ## Business problem
 Late deliveries can hurt customer trust. This project asks: **where are deliveries late, and where is the business losing money?**
